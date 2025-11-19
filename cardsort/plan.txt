@@ -1,0 +1,8 @@
+Card
+    Hp, attack, ENUM ability & name
+
+DeckShuffler
+    Random queue maker
+
+Deck
+    Queue, holds card objects
